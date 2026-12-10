@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://getnomadai.app/sitemap.xml
