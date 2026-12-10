@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon.png" width="128" height="128" alt="Nomad AI">
+  <img src="icon-rounded.png" width="128" height="128" alt="Nomad AI">
 </p>
 
 <h1 align="center">Nomad AI — website</h1>
