@@ -310,12 +310,15 @@ footer a { color: var(--muted); } footer .right { margin-left: auto; display: fl
   </div>
 
   <div class="wrap" style="margin-top:46px">
-    <div class="split" style="gap:40px">
-      <div class="phone shot reveal d1">
+    <!-- The pair reveals as one. Observed separately they did not: .split
+         centres its children, so the shorter text column starts lower down
+         and crossed the observer threshold a scroll-step after the phone. -->
+    <div class="split reveal" style="gap:40px">
+      <div class="phone shot">
         <div class="screen"><img src="shot-chat.png" alt="Nomad AI answering a question about purifying water, offline on the phone"></div>
       </div>
 
-      <div class="words reveal d2" style="max-width:400px;text-align:left">
+      <div class="words" style="max-width:400px;text-align:left">
         <p class="eyebrow">On the phone, not in a data center</p>
         <h2 style="font-size:clamp(28px,3.4vw,38px);line-height:1.12">A free language model that answers from the hardware on your device.</h2>
         <ul class="ticks">
