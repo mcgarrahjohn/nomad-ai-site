@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy — Nomad AI</title>
+<meta name="description" content="Nomad AI collects nothing. No account, no server, no analytics. Everything stays on the phone.">
+<link rel="canonical" href="https://getnomadai.app/privacy.html">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f8f9ff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10141a" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Privacy Policy — Nomad AI">
+<meta property="og:description" content="Nomad AI collects nothing. No account, no server, no analytics.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://getnomadai.app/privacy.html">
+<meta property="og:image" content="https://getnomadai.app/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f8f9ff; --bg-2: #eff4ff; --fg: #0b1c30; --muted: #334155; --faint: #64748b;
+  --line: rgba(11,28,48,.10); --keyline: #d3e4fe; --divider: #dce9ff;
+  --card: #ffffff; --tile: #eff4ff; --inverse: #213145; --on-inverse: #eaf1ff;
+  --ember: #ff5e1e; --ember-pale: #ffdbd0; --glacial: #0ea5e9; --meadow: #10b981;
+  --alert-fill: #ffdad6; --on-alert: #93000a;
+  --glass: rgba(255,255,255,.66); --glass-edge: rgba(255,255,255,.9);
+  --shadow: 0 1px 2px rgba(11,28,48,.05), 0 12px 40px rgba(11,28,48,.09);
+  --display: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+  --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #10141a; --bg-2: #161b23; --fg: #eaf1ff; --muted: #94a3b8; --faint: #64748b;
+    --line: rgba(255,255,255,.12); --keyline: rgba(255,255,255,.12); --divider: rgba(255,255,255,.10);
+    --card: #1a212b; --tile: #202732; --inverse: #2b3647;
+    --glass: rgba(26,33,43,.6); --glass-edge: rgba(255,255,255,.12);
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 16px 48px rgba(0,0,0,.5);
+    --alert-fill: #4a1c19; --on-alert: #ffb7b0;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.5 var(--sans); letter-spacing: -.011em; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+a { color: var(--ember); text-decoration: none; } a:hover { text-decoration: underline; }
+:focus-visible { outline: 3px solid var(--ember); outline-offset: 2px; border-radius: 8px; }
+code { font-family: var(--mono); font-size: .86em; }
+h1, h2, h3 { font-family: var(--display); letter-spacing: -.028em; margin: 0; font-weight: 700; }
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 22px; }
+.center { text-align: center; }
+.skip { position: absolute; left: -999px; top: 8px; z-index: 100; background: var(--ember); color: #fff; padding: 8px 14px; border-radius: 10px; }
+.skip:focus { left: 8px; }
+
+.eyebrow { font: 600 12px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--faint); margin: 0 0 14px; }
+h2.big { font-size: clamp(34px, 5.2vw, 60px); line-height: 1.05; }
+.lede { font-size: clamp(18px, 1.9vw, 22px); line-height: 1.45; color: var(--muted); font-weight: 500; max-width: 720px; margin: 18px auto 0; }
+.lede b { color: var(--fg); font-weight: 600; }
+.glass { background: var(--glass); -webkit-backdrop-filter: blur(24px) saturate(180%); backdrop-filter: blur(24px) saturate(180%); border: 1px solid var(--glass-edge); box-shadow: var(--shadow); }
+.card { background: var(--card); border: 1px solid var(--keyline); border-radius: 14px; box-shadow: 0 1px 2px rgba(11,28,48,.05); }
+
+.js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }
+.js .reveal.in { opacity: 1; transform: none; }
+.js .d1 { transition-delay: .08s; } .js .d2 { transition-delay: .16s; } .js .d3 { transition-delay: .24s; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .js .reveal { opacity: 1; transform: none; transition: none; } }
+
+.pill { display: inline-flex; align-items: center; gap: 8px; border: 0; cursor: pointer; background: var(--ember); color: #fff; font: 600 15px var(--sans); padding: 13px 26px; border-radius: 980px; transition: filter .2s, transform .2s; }
+.pill:hover { filter: brightness(1.08); text-decoration: none; } .pill:active { transform: scale(.97); }
+.pill.big { font-size: 18px; padding: 16px 34px; }
+.pill.quiet { background: color-mix(in srgb, var(--fg) 8%, transparent); color: var(--fg); font-weight: 500; }
+.pill.quiet:hover { filter: none; background: color-mix(in srgb, var(--fg) 14%, transparent); }
+/* GitHub mark, inlined so it takes currentColor: slate in the nav and footer,
+   white on the ember button, and it follows the link's hover colour. */
+.gh { width: 1em; height: 1em; fill: currentColor; flex: none; }
+nav .links a:has(.gh), footer a:has(.gh) { display: inline-flex; align-items: center; gap: 6px; }
+
+/* Nav */
+nav { position: sticky; top: 0; z-index: 50; }
+nav .inner { display: flex; align-items: center; gap: 18px; height: 54px; }
+nav .mark { display: flex; align-items: center; gap: 9px; font: 700 17px var(--display); color: var(--fg); letter-spacing: -.02em; }
+nav .mark img { width: 26px; height: 26px; border-radius: 7px; }
+nav .links { margin-left: auto; display: flex; gap: 22px; align-items: center; }
+nav .links a { color: var(--muted); font-size: 14px; font-weight: 500; }
+nav .links a:hover { color: var(--fg); text-decoration: none; }
+@media (max-width: 720px) { nav .links a.hide-sm { display: none; } }
+
+/* Hero */
+.hero { padding: 56px 0 24px; text-align: center; position: relative; overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: -10% -10% auto; height: 820px; z-index: -1; pointer-events: none; filter: blur(34px);
+  -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent);
+  background:
+    radial-gradient(38% 46% at 20% 26%, color-mix(in srgb, var(--ember) 26%, transparent), transparent 70%),
+    radial-gradient(34% 42% at 80% 20%, color-mix(in srgb, var(--glacial) 24%, transparent), transparent 70%),
+    radial-gradient(40% 40% at 62% 62%, color-mix(in srgb, var(--meadow) 16%, transparent), transparent 70%),
+    radial-gradient(30% 34% at 30% 70%, color-mix(in srgb, var(--ember) 14%, transparent), transparent 70%); }
+@media (prefers-color-scheme: dark) { .hero::before { opacity: .62; } }
+.hero img.app-icon { width: 140px; height: 140px; border-radius: 31px; display: block; margin: 0 auto 18px; box-shadow: var(--shadow); }
+.hero h1 { font-size: clamp(56px, 10vw, 104px); line-height: 1; letter-spacing: -.045em; }
+.hero .tagline { font: 700 clamp(22px, 3.4vw, 38px)/1.14 var(--display); letter-spacing: -.03em; margin: 12px auto 0; max-width: 820px; }
+.hero .tagline em { font-style: normal; color: var(--ember); }
+.cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 30px; }
+.note { color: var(--faint); font-size: 13px; margin-top: 14px; font-family: var(--mono); letter-spacing: .04em; }
+
+/* Real screenshots sit in the same bezel: the shot already carries its own
+   status bar and Dynamic Island, so the mock notch is dropped and the screen
+   height follows the image instead of the fixed 592px. */
+.phone.shot .screen { height: auto; display: block; }
+.phone.shot .screen img { width: 100%; height: auto; display: block; }
+.phone.shot .notch { display: none; }
+/* Phone mockups — HTML after the real SwiftUI views */
+.phone { width: 300px; border-radius: 42px; padding: 11px; background: linear-gradient(170deg, #2a3443, #11161e); box-shadow: 0 2px 6px rgba(0,0,0,.2), 0 30px 70px rgba(11,28,48,.26); flex: none; }
+.phone .screen { background: var(--bg); border-radius: 32px; overflow: hidden; height: 592px; display: flex; flex-direction: column; position: relative; text-align: left; }
+.phone .notch { position: absolute; top: 9px; left: 50%; transform: translateX(-50%); width: 92px; height: 24px; border-radius: 14px; background: #11161e; z-index: 3; }
+.ph-head { display: flex; align-items: center; gap: 8px; padding: 44px 14px 10px; }
+.ph-head .ic { width: 26px; height: 26px; border-radius: 7px; }
+.ph-head .nm { font: 700 15px var(--display); }
+.ph-chip { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; background: var(--tile); border-radius: 980px; padding: 5px 9px; font: 600 9px var(--mono); letter-spacing: .06em; color: var(--muted); }
+.ph-chip i { width: 6px; height: 6px; border-radius: 50%; background: var(--meadow); display: block; }
+.ph-sos { background: var(--ember); color: #fff; border-radius: 980px; padding: 6px 11px; font: 600 10px var(--mono); letter-spacing: .06em; }
+.ph-body { flex: 1; overflow: hidden; padding: 4px 14px 0; display: flex; flex-direction: column; gap: 12px; }
+.bubble-me { align-self: flex-end; max-width: 78%; background: var(--ember); color: #fff; padding: 11px 14px; border-radius: 16px 5px 16px 16px; font-size: 14px; line-height: 1.4; }
+.bubble-ai { background: var(--card); border: 1px solid var(--keyline); border-radius: 5px 16px 16px 16px; padding: 12px; box-shadow: 0 1px 2px rgba(11,28,48,.05); }
+.bubble-ai .who { display: flex; align-items: center; gap: 5px; font: 600 9px var(--mono); letter-spacing: .06em; color: var(--muted); margin-bottom: 7px; }
+.bubble-ai .who b { width: 11px; height: 11px; border-radius: 50%; background: var(--ember); display: block; }
+.bubble-ai p { margin: 0; font-size: 13.5px; line-height: 1.45; }
+.bubble-ai .stat { margin-top: 9px; padding-top: 7px; border-top: 1px solid var(--divider); font: 500 9px var(--mono); letter-spacing: .06em; color: var(--faint); }
+.composer { margin: 0 14px 12px; display: flex; align-items: center; gap: 9px; background: var(--card); border: 1px solid var(--keyline); border-radius: 980px; padding: 7px 7px 7px 13px; box-shadow: 0 1px 2px rgba(11,28,48,.05); }
+.composer .ph { flex: 1; color: var(--faint); font-size: 13px; }
+.composer .send { width: 32px; height: 32px; border-radius: 50%; background: var(--ember); color: #fff; display: grid; place-items: center; font-size: 15px; }
+/* The real NomadTabBar, scaled: the phone mock is 300px to the app's ~393pt,
+   so every measurement below is the app's value x .76 — 18pt icon -> 14px,
+   12pt label -> 9px, the pill's 18pt corner -> 14px. Opaque canvas with a
+   soft shadow above it, not a hairline, which is what the app draws. */
+.ph-tabs { display: flex; align-items: flex-start; padding: 4.5px 4.5px calc(4px + env(safe-area-inset-bottom)); background: var(--bg); box-shadow: 0 -2px 8px rgba(11,28,48,.05); --ic-knock: var(--bg); }
+.ph-tabs span { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; margin: 0 2px; padding: 4.5px 0; border-radius: 14px; font: 500 9px var(--sans); color: var(--muted); }
+.ph-tabs span.on { background: var(--ember); color: #fff; --ic-knock: var(--ember); }
+.ph-tabs svg { width: 14px; height: 14px; display: block; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.ph-tabs svg .line, .ph-tabs svg .knock { fill: none; }
+/* Active tabs take the filled member of each SF Symbol pair: the glyph fills
+   and the detail inside it is knocked back out in the pill's own colour. */
+.ph-tabs span.on svg { fill: currentColor; stroke-width: 1.1; }
+.ph-tabs span.on svg .line { fill: none; stroke: var(--ic-knock); stroke-width: 2.8; }
+.ph-tabs span.on svg .knock { fill: var(--ic-knock); stroke: var(--ic-knock); }
+/* The right bubble overlaps the left one, so it carries a stroke in the
+   surface colour to hold the gap open — under the fill, via paint-order. */
+.ph-tabs svg .gap { fill: var(--ic-knock); }
+.ph-tabs span.on svg .gap { fill: currentColor; stroke: var(--ic-knock); stroke-width: 2.2; paint-order: stroke fill; }
+
+/* Compass mock */
+.dial { width: 220px; height: 220px; margin: 6px auto; position: relative; }
+.dial .ring { position: absolute; inset: 0; border-radius: 50%; border: 1.5px solid var(--divider); }
+.dial .face { position: absolute; inset: 14px; border-radius: 50%; background: var(--bg); border: 1px solid var(--tile); }
+.dial .cap { position: absolute; left: 50%; top: 50%; width: 78px; height: 78px; margin: -39px 0 0 -39px; border-radius: 50%; background: var(--card); border: 1.5px solid var(--tile); display: grid; place-items: center; z-index: 2; }
+.dial .cap b { font: 700 20px var(--display); display: block; }
+.dial .cap i { font: 600 11px var(--mono); letter-spacing: .06em; color: var(--ember); font-style: normal; display: block; text-align: center; }
+.dial .needle { position: absolute; left: 50%; top: 50%; width: 12px; height: 99px; margin: -99px 0 0 -6px; transform-origin: 50% 100%; transform: rotate(312deg); background: var(--ember); clip-path: polygon(50% 0, 100% 100%, 50% 89%, 0 100%); }
+.dial .tail { position: absolute; left: 50%; top: 50%; width: 9px; height: 99px; margin: 0 0 0 -4.5px; transform-origin: 50% 0; transform: rotate(312deg); background: var(--keyline); clip-path: polygon(50% 100%, 100% 0, 50% 11%, 0 0); }
+.dial span.pt { position: absolute; font: 600 11px var(--mono); color: var(--fg); }
+.dial span.n { color: var(--ember); }
+
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+.tiles div { background: var(--tile); border-radius: 9px; padding: 8px 7px; }
+.tiles b { display: block; font: 600 8px var(--mono); letter-spacing: .06em; color: var(--faint); margin-bottom: 4px; }
+.tiles i { font: 600 10px var(--mono); font-style: normal; white-space: nowrap; }
+
+/* Sections */
+section { padding: 92px 0; }
+section.band { background: var(--bg-2); }
+.split { display: flex; gap: 56px; align-items: center; justify-content: center; flex-wrap: wrap; }
+.split .words { flex: 1 1 360px; max-width: 480px; }
+.split h2 { font-size: clamp(30px, 3.8vw, 44px); line-height: 1.1; }
+.split p { color: var(--muted); font-size: 17px; margin: 16px 0 0; }
+.ticks { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 12px; }
+/* Block with an absolutely placed tick, NOT flex: as a flex row the bold
+   lead-in and the sentence after it became two separate flex items, each
+   sized on its own, so every line read as two ragged columns. */
+.ticks li { position: relative; padding-left: 29px; font-size: 15.5px; color: var(--muted); }
+.ticks li::before { content: ""; position: absolute; left: 0; top: 3px; width: 18px; height: 18px; border-radius: 50%; background: color-mix(in srgb, var(--ember) 14%, transparent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.4l2.8 2.8 6-6.4' fill='none' stroke='%23ff5e1e' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-size: 13px; background-position: center; background-repeat: no-repeat; }
+.ticks li b { color: var(--fg); font-weight: 600; }
+/* Same list, slate cross instead of an ember check — used for the column that
+   describes what you are leaving behind, so it reads as a contrast and not as
+   another feature list. */
+.ticks.crosses li::before { background: color-mix(in srgb, var(--faint) 16%, transparent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.6 4.6l6.8 6.8M11.4 4.6l-6.8 6.8' fill='none' stroke='%2364748b' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E"); background-size: 13px; background-position: center; background-repeat: no-repeat; }
+.ticks.crosses li b { color: var(--muted); }
+.two .ticks { margin-top: 16px; }
+
+.grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 44px; }
+.grid3 .card { padding: 24px; }
+.grid3 h3 { font-size: 20px; margin-bottom: 8px; }
+.grid3 p { color: var(--muted); font-size: 15px; margin: 0; }
+.grid3 .num { font: 700 34px var(--display); color: var(--ember); line-height: 1; margin-bottom: 10px; }
+
+/* Dark SOS band */
+.sos-band { background: var(--inverse); color: var(--on-inverse); }
+.sos-band .eyebrow { color: var(--ember-pale); }
+.sos-band h2 { color: #fff; }
+.sos-band p { color: color-mix(in srgb, var(--on-inverse) 82%, transparent); }
+.sos-band .ticks li { color: color-mix(in srgb, var(--on-inverse) 80%, transparent); }
+.sos-band .ticks li b { color: #fff; }
+.beacon { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 18px; width: 300px; }
+.beacon .row { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.beacon .dot { width: 38px; height: 38px; border-radius: 50%; background: rgba(255,94,30,.22); display: grid; place-items: center; color: var(--ember); font-size: 17px; }
+.beacon .ttl { font: 700 16px var(--display); color: #fff; }
+.beacon .sub { font: 600 9px var(--mono); letter-spacing: .06em; color: rgba(234,241,255,.6); }
+.beacon .stand { margin-left: auto; font: 600 9px var(--mono); letter-spacing: .06em; background: rgba(255,255,255,.1); padding: 5px 9px; border-radius: 980px; }
+.beacon .go { background: var(--ember); color: #fff; border-radius: 980px; text-align: center; padding: 15px; font: 700 15px var(--display); }
+.beacon .cap { font-size: 12px; color: rgba(234,241,255,.65); margin: 12px 0 0; line-height: 1.45; }
+
+/* Install box */
+.box { background: var(--card); border: 1px solid var(--keyline); border-radius: 16px; padding: 26px; text-align: left; }
+.box h3 { font-size: 19px; margin-bottom: 12px; }
+pre { margin: 0; overflow-x: auto; background: var(--tile); border-radius: 10px; padding: 14px 16px; font: 500 12.5px/1.65 var(--mono); color: var(--fg); }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-top: 38px; align-items: start; }
+
+/* Data table */
+table { width: 100%; border-collapse: collapse; margin-top: 26px; font-size: 14.5px; }
+th, td { text-align: left; padding: 11px 10px; border-bottom: 1px solid var(--divider); }
+th { font: 600 10px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--faint); }
+td b { font-weight: 600; }
+td.lic { font-family: var(--mono); font-size: 12px; color: var(--muted); white-space: nowrap; }
+@media (max-width: 620px) { td.lic { white-space: normal; } }
+
+footer { padding: 54px 0 70px; border-top: 1px solid var(--line); color: var(--faint); font-size: 14px; }
+footer .inner { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+footer a { color: var(--muted); } footer .right { margin-left: auto; display: flex; gap: 18px; }
+.disclaim { margin-top: 18px; font-size: 13px; color: var(--faint); max-width: 640px; line-height: 1.55; }
+</style>
+</head>
+<body>
+<nav class="glass">
+  <div class="wrap inner">
+    <a class="mark" href="/"><img src="icon-rounded.png" alt=""> Nomad AI</a>
+    <div class="links"><a href="/">Back to the app</a></div>
+  </div>
+</nav>
+
+<main id="main">
+<section>
+  <div class="wrap">
+    <div class="center">
+      <p class="eyebrow reveal">Privacy</p>
+      <h2 class="big reveal d1">We collect nothing.</h2>
+      <p class="lede reveal d1">Last updated 11 December 2026. The same text is carried inside the app, so you can read it with no signal.</p>
+    </div>
+    <div class="two" style="margin-top:38px">
+      <div class="box reveal"><h3>The short version</h3><p>SEO Designs (&ldquo;we&rdquo;, &ldquo;us&rdquo;) operates the Nomad AI mobile application. We collect nothing. There is no account, no server of ours, no analytics and no tracking of any kind. Nothing you type, say, photograph or go near is sent to us, because there is nowhere for it to be sent.</p></div>
+      <div class="box reveal"><h3>What stays on your phone</h3><p>Your conversations, any photos or documents you attach, your position and saved places, your downloaded models and map regions, and your settings are all stored on the device and never leave it. Deleting the app removes all of it.</p></div>
+      <div class="box reveal"><h3>When the app uses the network</h3><p>The app makes three kinds of request, all optional and all started by you:
+<ul class="ticks">
+<li><b>Downloading a model</b>, once, from Hugging Face. After that the chat answers with the radio off.</li>
+<li><b>Downloading a map region</b> — streets from OpenStreetMap, terrain from AWS Terrain Tiles — for an area you choose before you travel.</li>
+<li><b>A web search</b>, only when you ask for one and only if a connection exists. The chat marks plainly when a result came from the web rather than from the phone.</li>
+</ul>
+These go directly from your phone to those providers. We are not in the middle and we receive nothing. Each provider will see your IP address, as any website does.</p></div>
+      <div class="box reveal"><h3>Permissions, and why</h3><p><ul class="ticks">
+<li><b>Location</b> — to show where you are, which way you are facing and the way back. If you turn on trail recording it keeps running while the phone is in your pocket, which iOS marks with the blue status bar indicator. Your position is never transmitted.</li>
+<li><b>Camera</b> — only when you take a photo to ask about it. The photo is read by a model on the phone.</li>
+<li><b>Microphone</b> — only when you use voice typing. Speech is transcribed on the phone by Whisper.</li>
+</ul>
+Every one of these can be refused, and the rest of the app keeps working.</p></div>
+      <div class="box reveal"><h3>Children</h3><p>The app collects no personal information from anyone, children included. There is nothing to request, correct or delete, because we hold nothing.</p></div>
+      <div class="box reveal"><h3>First aid and survival material</h3><p>The bundled manuals are public-domain US Government works, reproduced as published. They are reference, not a substitute for training or professional help. Get to professional care when you can.</p></div>
+      <div class="box reveal"><h3>Other services you may reach</h3><p>Downloading a model, a map region or a web result contacts that provider directly, and their own privacy policy governs what they do with the request. We have no control over them and receive nothing back about it.</p></div>
+      <div class="box reveal"><h3>Changes</h3><p>If this policy ever changes, the new version will be published here and carried in the next release of the app, with the date above updated.</p></div>
+      <div class="box reveal"><h3>Contact</h3><p>SEO Designs<br><a href="mailto:contact@seodesigns.com">contact@seodesigns.com</a><br>PO Box 590007, San Francisco, CA 94159</p><p>The source code is at <a href="https://github.com/mcgarrahjohn/nomad-ai">github.com/mcgarrahjohn/nomad-ai</a>, where anything you think is wrong can be raised in the open.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <p>Nomad AI — built for where the bars run out.</p>
+      <div class="foot-links">
+        <a href="/">Home</a>
+        <a href="https://github.com/mcgarrahjohn/nomad-ai">GitHub</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.documentElement.classList.add('js');
+const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }, { threshold: .08 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
