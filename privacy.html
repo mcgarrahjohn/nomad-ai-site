@@ -233,6 +233,11 @@ footer .inner { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; 
 footer a { color: var(--muted); } footer .right { margin-left: auto; display: flex; gap: 18px; }
 .disclaim { margin-top: 18px; font-size: 13px; color: var(--faint); max-width: 640px; line-height: 1.55; }
 
+/* One column, not the home page's auto-fit grid. A policy is prose: at desktop
+   width that grid made three tall narrow columns you had to read down and back
+   up, and it matched neither the app's sheet nor how anyone reads terms. */
+.policy { display: grid; gap: 18px; max-width: 720px; margin: 38px auto 0; }
+
 /* Privacy page: the tick list sits between two paragraphs, so it needs room
    under it as well as over it. The site's .ticks only has a top margin. */
 .box .ticks { margin: 14px 0 16px; gap: 10px; }
@@ -262,7 +267,7 @@ footer a { color: var(--muted); } footer .right { margin-left: auto; display: fl
       <h2 class="big reveal d1">We collect nothing.</h2>
       <p class="lede reveal d1">Last updated 11 December 2026. The same text is carried inside the app, so you can read it with no signal.</p>
     </div>
-    <div class="two" style="margin-top:38px">
+    <div class="policy">
       <div class="box reveal"><h3>The short version</h3><p>SEO Designs (&ldquo;we&rdquo;, &ldquo;us&rdquo;) operates the Nomad AI mobile application. We collect nothing. There is no account, no server of ours, no analytics and no tracking of any kind. Nothing you type, say, photograph or go near is sent to us, because there is nowhere for it to be sent.</p></div>
       <div class="box reveal"><h3>What stays on your phone</h3><p>Your conversations, any photos or documents you attach, your position and saved places, your downloaded models and map regions, and your settings are all stored on the device and never leave it. Deleting the app removes all of it.</p></div>
       <div class="box reveal"><h3>When the app uses the network</h3><p>The app makes three kinds of request, all optional and all started by you:</p>
